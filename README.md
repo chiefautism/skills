@@ -16,12 +16,12 @@ Using the [skills CLI](https://skills.sh):
 
 ```bash
 # Install all skills
-npx skills add chiefautism/prompt-translator
+npx skills add chiefautism/skills
 
 # Or install a specific skill
-npx skills add chiefautism/prompt-translator --skill prompt-translator
-npx skills add chiefautism/prompt-translator --skill socratic-tutor
-npx skills add chiefautism/prompt-translator --skill lean-formalization-assurance
+npx skills add chiefautism/skills --skill prompt-translator
+npx skills add chiefautism/skills --skill socratic-tutor
+npx skills add chiefautism/skills --skill lean-formalization-assurance
 ```
 
 Or copy either `SKILL.md` directly into your agent's skills directory (e.g. `~/.agents/skills/<skill-name>/SKILL.md` or `.claude/skills/<skill-name>/SKILL.md`).
